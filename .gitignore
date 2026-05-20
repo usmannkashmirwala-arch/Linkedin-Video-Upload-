@@ -2,8 +2,15 @@ node_modules/
 frontend/dist/
 backend/dist/
 .env
+.env.*
+!.env.example
 data/
 uploads/
 *.db
+*.tsbuildinfo
 .DS_Store
 *.zip
+dist/
+*.log
+coverage/
+.cache/
